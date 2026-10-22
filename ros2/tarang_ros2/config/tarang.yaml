@@ -1,0 +1,22 @@
+# Example parameters for tarang_bridge. Leave a config.* value empty to keep
+# what is stored in the module; set it to apply (write -> flash -> restart ->
+# verify) once at start-up. Values use the same syntax as tarang_cli
+# (`tarang_cli params` lists them).
+tarang_bridge:
+  ros__parameters:
+    port: /dev/ttyUSB0
+    baud: 9600
+    auto_baud: true
+    simulate: false
+    default_destination: ""          # e.g. "3C:C1:F6:05:00:05:D9:69" (ROOT only)
+    poll_link_quality_on_rx: true
+    reconnect_period_s: 2.0
+    log_dir: ""                      # e.g. "/tmp/tarang_logs" for raw/app logs
+    config:
+      role: ""                       # ROOT / SLAVE
+      data_rate: ""                  # e.g. "SF9 / BW125"
+      channel: ""                    # e.g. "865.5"
+      power: ""                      # 0..22 (dBm)
+      pan_id: ""                     # e.g. "DE6E"
+      confirm: ""                    # on / off
+      baud: ""                       # e.g. 115200
